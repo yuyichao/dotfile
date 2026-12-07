@@ -46,7 +46,6 @@ if [ "$needs_subdir" = 1 ]; then
             add_subdir xprofile
             add_subdir matplotlib
             add_subdir xfce_terminal
-            add_subdir konsole
             add_subdir fontconfig
             add_subdir nacs-lab
             add_subdir qtcurve
