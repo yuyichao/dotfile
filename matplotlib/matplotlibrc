@@ -1,2 +1,2 @@
-backend: Qt5Agg
+backend: QtAgg
 image.cmap: viridis
