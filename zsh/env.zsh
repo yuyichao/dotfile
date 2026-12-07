@@ -12,6 +12,10 @@ export EDITOR=emacs
     export PATH="${HOME}/bin:${PATH}"
 }
 
+[[ -d "${HOME}/.local/bin" ]] && ! [[ ":${PATH}:" =~ ":${HOME}/.local/bin:" ]] && {
+    export PATH="${HOME}/.local/bin:${PATH}"
+}
+
 [[ -d "/mingw64/bin" ]] && ! [[ ":${PATH}:" =~ ":/mingw64/bin:" ]] && {
     export PATH="/mingw64/bin:${PATH}"
 }
