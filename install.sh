@@ -43,7 +43,6 @@ if [ "$needs_subdir" = 1 ]; then
             add_subdir mutt
             add_subdir hg
             add_subdir dm
-            add_subdir xprofile
             add_subdir matplotlib
             add_subdir xfce_terminal
             add_subdir fontconfig
