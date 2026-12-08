@@ -40,24 +40,24 @@ _jl_arm_single_target='native'
 _jl_aa64_single_target='native'
 
 case "$arch" in
-  x86_64|x86-64)
-    julia_opts=("${julia_base_opts[@]}" MARCH=x86-64 JULIA_CPU_TARGET="${_jl_x86_target}")
-    julia_single_opts=("${julia_base_opts[@]}" MARCH=x86-64
-                       JULIA_CPU_TARGET="${_jl_x86_single_target}")
-    ;;
-  i?86)
-    julia_opts=("${julia_base_opts[@]}" MARCH=pentium4 JULIA_CPU_TARGET="${_jl_x86_target}")
-    julia_single_opts=("${julia_base_opts[@]}" MARCH=pentium4
-                       JULIA_CPU_TARGET="${_jl_x86_single_target}")
-    ;;
-  aarch64)
-    julia_opts=("${julia_base_opts[@]}" MARCH=armv8-a JULIA_CPU_TARGET="${_jl_aa64_target}")
-    julia_single_opts=("${julia_base_opts[@]}" MARCH=armv8-a
-                       JULIA_CPU_TARGET="${_jl_aa64_single_target}")
-    ;;
-  armv7l|armv8l)
-    julia_opts=("${julia_base_opts[@]}" MARCH=armv7-a JULIA_CPU_TARGET="${_jl_arm_target}")
-    julia_single_opts=("${julia_base_opts[@]}" MARCH=armv7-a
-                       JULIA_CPU_TARGET="${_jl_arm_single_target}")
-    ;;
+    x86_64|x86-64)
+        julia_opts=("${julia_base_opts[@]}" MARCH=x86-64 JULIA_CPU_TARGET="${_jl_x86_target}")
+        julia_single_opts=("${julia_base_opts[@]}" MARCH=x86-64
+                           JULIA_CPU_TARGET="${_jl_x86_single_target}")
+        ;;
+    i?86)
+        julia_opts=("${julia_base_opts[@]}" MARCH=pentium4 JULIA_CPU_TARGET="${_jl_x86_target}")
+        julia_single_opts=("${julia_base_opts[@]}" MARCH=pentium4
+                           JULIA_CPU_TARGET="${_jl_x86_single_target}")
+        ;;
+    aarch64)
+        julia_opts=("${julia_base_opts[@]}" MARCH=armv8-a JULIA_CPU_TARGET="${_jl_aa64_target}")
+        julia_single_opts=("${julia_base_opts[@]}" MARCH=armv8-a
+                           JULIA_CPU_TARGET="${_jl_aa64_single_target}")
+        ;;
+    armv7l|armv8l)
+        julia_opts=("${julia_base_opts[@]}" MARCH=armv7-a JULIA_CPU_TARGET="${_jl_arm_target}")
+        julia_single_opts=("${julia_base_opts[@]}" MARCH=armv7-a
+                           JULIA_CPU_TARGET="${_jl_arm_single_target}")
+        ;;
 esac
